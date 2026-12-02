@@ -1,0 +1,101 @@
+﻿video,timestamp_s,read_ok,detections,classes,confidences,image
+video_1.mp4,0.0,True,0,,,video_1_00m00s.jpg
+video_1.mp4,30.0,True,1,Enemigo:1,Enemigo:0.744,video_1_00m30s.jpg
+video_1.mp4,60.0,True,0,,,video_1_01m00s.jpg
+video_1.mp4,90.0,True,1,Protagonista:1,Protagonista:0.812,video_1_01m30s.jpg
+video_1.mp4,120.0,True,2,Enemigo:1; Protagonista:1,Enemigo:0.967; Protagonista:0.927,video_1_02m00s.jpg
+video_1.mp4,150.0,True,1,Protagonista:1,Protagonista:0.938,video_1_02m30s.jpg
+video_1.mp4,180.0,True,1,Protagonista:1,Protagonista:0.886,video_1_03m00s.jpg
+video_1.mp4,210.0,True,2,Protagonista:2,Protagonista:0.892; Protagonista:0.834,video_1_03m30s.jpg
+video_1.mp4,240.0,True,2,Protagonista:2,Protagonista:0.844; Protagonista:0.762,video_1_04m00s.jpg
+video_1.mp4,270.0,True,2,Protagonista:2,Protagonista:0.779; Protagonista:0.536,video_1_04m30s.jpg
+video_1.mp4,300.0,True,0,,,video_1_05m00s.jpg
+video_1.mp4,330.0,True,2,Protagonista:2,Protagonista:0.814; Protagonista:0.509,video_1_05m30s.jpg
+video_1.mp4,360.0,True,2,Protagonista:2,Protagonista:0.831; Protagonista:0.805,video_1_06m00s.jpg
+video_1.mp4,390.0,True,1,Protagonista:1,Protagonista:0.823,video_1_06m30s.jpg
+video_1.mp4,420.0,True,2,Protagonista:2,Protagonista:0.626; Protagonista:0.546,video_1_07m00s.jpg
+video_1.mp4,450.0,True,1,Protagonista:1,Protagonista:0.895,video_1_07m30s.jpg
+video_1.mp4,480.0,True,0,,,video_1_08m00s.jpg
+video_1.mp4,510.0,True,3,Enemigo:2; Protagonista:1,Enemigo:0.953; Protagonista:0.614; Enemigo:0.542,video_1_08m30s.jpg
+video_1.mp4,540.0,True,1,Protagonista:1,Protagonista:0.918,video_1_09m00s.jpg
+video_1.mp4,570.0,True,2,Protagonista:2,Protagonista:0.691; Protagonista:0.624,video_1_09m30s.jpg
+video_1.mp4,600.0,True,2,Aliado:1; Protagonista:1,Aliado:0.862; Protagonista:0.830,video_1_10m00s.jpg
+video_1.mp4,630.0,True,0,,,video_1_10m30s.jpg
+video_1.mp4,660.0,True,3,Enemigo:1; Protagonista:2,Protagonista:0.814; Protagonista:0.669; Enemigo:0.556,video_1_11m00s.jpg
+video_1.mp4,690.0,True,0,,,video_1_11m30s.jpg
+video_1.mp4,720.0,True,1,Enemigo:1,Enemigo:0.580,video_1_12m00s.jpg
+video_1.mp4,750.0,True,0,,,video_1_12m30s.jpg
+video_1.mp4,780.0,True,1,Protagonista:1,Protagonista:0.736,video_1_13m00s.jpg
+video_1.mp4,810.0,True,0,,,video_1_13m30s.jpg
+video_1.mp4,840.0,True,1,Protagonista:1,Protagonista:0.702,video_1_14m00s.jpg
+video_1.mp4,870.0,True,0,,,video_1_14m30s.jpg
+video_1.mp4,900.0,True,2,Protagonista:2,Protagonista:0.750; Protagonista:0.510,video_1_15m00s.jpg
+video_1.mp4,930.0,True,0,,,video_1_15m30s.jpg
+video_1.mp4,960.0,True,1,Protagonista:1,Protagonista:0.764,video_1_16m00s.jpg
+video_1.mp4,990.0,True,0,,,video_1_16m30s.jpg
+video_1.mp4,1020.0,True,2,Protagonista:2,Protagonista:0.913; Protagonista:0.721,video_1_17m00s.jpg
+video_1.mp4,1050.0,True,1,Protagonista:1,Protagonista:0.884,video_1_17m30s.jpg
+video_1.mp4,1080.0,True,2,Protagonista:2,Protagonista:0.714; Protagonista:0.505,video_1_18m00s.jpg
+video_1.mp4,1110.0,True,2,Protagonista:2,Protagonista:0.713; Protagonista:0.644,video_1_18m30s.jpg
+video_1.mp4,1140.0,True,3,Protagonista:3,Protagonista:0.872; Protagonista:0.742; Protagonista:0.621,video_1_19m00s.jpg
+video_1.mp4,1170.0,True,1,Protagonista:1,Protagonista:0.614,video_1_19m30s.jpg
+video_1.mp4,1200.0,True,2,Protagonista:2,Protagonista:0.732; Protagonista:0.636,video_1_20m00s.jpg
+video_1.mp4,1230.0,True,1,Protagonista:1,Protagonista:0.812,video_1_20m30s.jpg
+video_1.mp4,1260.0,True,1,Protagonista:1,Protagonista:0.634,video_1_21m00s.jpg
+video_1.mp4,1290.0,True,1,Protagonista:1,Protagonista:0.860,video_1_21m30s.jpg
+video_1.mp4,1320.0,True,2,Protagonista:2,Protagonista:0.802; Protagonista:0.703,video_1_22m00s.jpg
+video_1.mp4,1350.0,True,1,Protagonista:1,Protagonista:0.932,video_1_22m30s.jpg
+video_1.mp4,1380.0,True,0,,,video_1_23m00s.jpg
+video_1.mp4,1410.0,True,2,Protagonista:2,Protagonista:0.906; Protagonista:0.723,video_1_23m30s.jpg
+video_1.mp4,1440.0,True,3,Enemigo:2; Protagonista:1,Enemigo:0.913; Protagonista:0.821; Enemigo:0.718,video_1_24m00s.jpg
+video_1.mp4,1470.0,True,1,Protagonista:1,Protagonista:0.888,video_1_24m30s.jpg
+video_1.mp4,1500.0,True,0,,,video_1_25m00s.jpg
+video_1.mp4,1530.0,True,0,,,video_1_25m30s.jpg
+video_1.mp4,1560.0,True,0,,,video_1_26m00s.jpg
+video_1.mp4,1590.0,True,1,Protagonista:1,Protagonista:0.871,video_1_26m30s.jpg
+video_1.mp4,1620.0,True,1,Protagonista:1,Protagonista:0.894,video_1_27m00s.jpg
+video_1.mp4,1650.0,True,1,Protagonista:1,Protagonista:0.903,video_1_27m30s.jpg
+video_1.mp4,1680.0,True,0,,,video_1_28m00s.jpg
+video_1.mp4,1710.0,True,1,Protagonista:1,Protagonista:0.926,video_1_28m30s.jpg
+video_1.mp4,1740.0,True,0,,,video_1_29m00s.jpg
+video_1.mp4,1770.0,True,0,,,video_1_29m30s.jpg
+video_1.mp4,1800.0,True,1,Protagonista:1,Protagonista:0.865,video_1_30m00s.jpg
+video_1.mp4,1830.0,True,3,Protagonista:3,Protagonista:0.936; Protagonista:0.898; Protagonista:0.552,video_1_30m30s.jpg
+video_1.mp4,1860.0,True,2,Protagonista:2,Protagonista:0.747; Protagonista:0.661,video_1_31m00s.jpg
+video_1.mp4,1890.0,True,1,Protagonista:1,Protagonista:0.646,video_1_31m30s.jpg
+video_1.mp4,1920.0,True,0,,,video_1_32m00s.jpg
+video_1.mp4,1950.0,True,0,,,video_1_32m30s.jpg
+video_1.mp4,1980.0,True,0,,,video_1_33m00s.jpg
+video_1.mp4,2010.0,True,0,,,video_1_33m30s.jpg
+video_1.mp4,2040.0,True,2,Protagonista:2,Protagonista:0.748; Protagonista:0.737,video_1_34m00s.jpg
+video_1.mp4,2070.0,True,0,,,video_1_34m30s.jpg
+video_1.mp4,2100.0,True,0,,,video_1_35m00s.jpg
+video_1.mp4,2130.0,True,0,,,video_1_35m30s.jpg
+video_2.mp4,0.0,True,0,,,video_2_00m00s.jpg
+video_2.mp4,30.0,True,0,,,video_2_00m30s.jpg
+video_2.mp4,60.0,True,0,,,video_2_01m00s.jpg
+video_2.mp4,90.0,True,1,Protagonista:1,Protagonista:0.818,video_2_01m30s.jpg
+video_2.mp4,120.0,True,0,,,video_2_02m00s.jpg
+video_2.mp4,150.0,True,1,Protagonista:1,Protagonista:0.642,video_2_02m30s.jpg
+video_2.mp4,180.0,True,1,Protagonista:1,Protagonista:0.689,video_2_03m00s.jpg
+video_2.mp4,210.0,True,1,Protagonista:1,Protagonista:0.643,video_2_03m30s.jpg
+video_2.mp4,240.0,True,1,Protagonista:1,Protagonista:0.790,video_2_04m00s.jpg
+video_2.mp4,270.0,True,0,,,video_2_04m30s.jpg
+video_2.mp4,300.0,True,0,,,video_2_05m00s.jpg
+video_2.mp4,330.0,True,1,Enemigo:1,Enemigo:0.918,video_2_05m30s.jpg
+video_2.mp4,360.0,True,3,Enemigo:1; Protagonista:2,Protagonista:0.835; Protagonista:0.808; Enemigo:0.788,video_2_06m00s.jpg
+video_2.mp4,390.0,True,2,Protagonista:2,Protagonista:0.951; Protagonista:0.871,video_2_06m30s.jpg
+video_2.mp4,420.0,True,2,Protagonista:2,Protagonista:0.946; Protagonista:0.884,video_2_07m00s.jpg
+video_2.mp4,450.0,True,1,Protagonista:1,Protagonista:0.857,video_2_07m30s.jpg
+video_2.mp4,480.0,True,1,Protagonista:1,Protagonista:0.809,video_2_08m00s.jpg
+video_2.mp4,510.0,True,2,Protagonista:2,Protagonista:0.944; Protagonista:0.814,video_2_08m30s.jpg
+video_2.mp4,540.0,True,2,Enemigo:1; Protagonista:1,Protagonista:0.841; Enemigo:0.586,video_2_09m00s.jpg
+video_2.mp4,570.0,True,0,,,video_2_09m30s.jpg
+video_2.mp4,600.0,True,2,Protagonista:2,Protagonista:0.831; Protagonista:0.818,video_2_10m00s.jpg
+video_2.mp4,630.0,True,2,Protagonista:2,Protagonista:0.897; Protagonista:0.858,video_2_10m30s.jpg
+video_2.mp4,660.0,True,0,,,video_2_11m00s.jpg
+video_2.mp4,690.0,True,2,Protagonista:2,Protagonista:0.950; Protagonista:0.781,video_2_11m30s.jpg
+video_2.mp4,720.0,True,0,,,video_2_12m00s.jpg
+video_2.mp4,750.0,True,3,Protagonista:3,Protagonista:0.877; Protagonista:0.835; Protagonista:0.622,video_2_12m30s.jpg
+video_2.mp4,780.0,True,0,,,video_2_13m00s.jpg
+video_2.mp4,810.0,True,2,Protagonista:2,Protagonista:0.896; Protagonista:0.512,video_2_13m30s.jpg
